@@ -18,7 +18,7 @@
 [![MCP 2025-11-25](https://img.shields.io/badge/MCP-2025--11--25%20Streamable%20HTTP-3b82f6?style=flat-square)](https://modelcontextprotocol.io)
 [![OAuth 2.1 + PKCE + DCR](https://img.shields.io/badge/OAuth%202.1-PKCE%20%2B%20DCR%20%2B%20RFC%208707-10b981?style=flat-square)](#connecting-ai-clients)
 [![Issues Welcome](https://img.shields.io/badge/Issues-Welcome-f59e0b?style=flat-square)](https://github.com/Kaiserunix/gemini-bastion-mcp/issues/new/choose)
-[![License: MIT](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red?style=flat-square)](LICENSE)
 
 **English | [简体中文](README.zh-CN.md)**
 
@@ -392,4 +392,4 @@ Enable `WATCHDOG_ENABLED=true` with `GITHUB_WEBHOOK_SECRET` (`>= 24` chars) and 
 - **Roadmap**: Per-job ephemeral container/microVM worker isolation (`v0.3`) and multi-operator RBAC policies.
 - **Contributing**: See [CONTRIBUTING.md](CONTRIBUTING.md) for local setup, architectural guardrails, and PR checklist.
 - **Security Policy**: See [SECURITY.md](SECURITY.md) for threat model and private vulnerability reporting.
-- **Release History & License**: [CHANGELOG.md](CHANGELOG.md) · [MIT License](LICENSE)
+- **Release History & License**: [CHANGELOG.md](CHANGELOG.md) · [MITNC-1.0 License](LICENSE)
